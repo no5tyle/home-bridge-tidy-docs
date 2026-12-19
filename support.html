@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — Home Bridge Tidy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --accent: #007aff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b0e;
+        --card: #16161a;
+        --fg: #f5f5f7;
+        --muted: #98989f;
+        --border: #2c2c2e;
+        --accent: #0a84ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    h1 { font-size: 28px; letter-spacing: -0.025em; margin: 0 0 12px; }
+    h2 { font-size: 17px; margin: 22px 0 6px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    .back { display: inline-block; margin-bottom: 16px; font-size: 14px; font-weight: 500; color: var(--accent); text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">&larr; Home Bridge Tidy</a>
+    <article class="card">
+      <h1>Support</h1>
+      <p>Need help getting Home Bridge Tidy connected to Home Assistant or Apple Home?</p>
+
+      <h2>Common Questions</h2>
+      <ul>
+        <li><strong>Can't connect with OAuth?</strong> Double-check that your Home Assistant URL includes <code>http://</code> or <code>https://</code> and is reachable from your iPhone/iPad. You can also paste a Long-Lived Access Token under <em>Settings &rarr; Authentication &rarr; Advanced</em>.</li>
+        <li><strong>Accessories aren't showing up?</strong> Make sure HomeKit permission is enabled in iOS Settings &rarr; Privacy &amp; Security &rarr; HomeKit. If you use non-bridged devices, toggle off <em>Only HomeKit Bridge accessories</em> in Settings.</li>
+        <li><strong>Accessory didn't match automatically?</strong> Tap <em>Map</em> in the <em>Unmatched</em> section on the Tidy tab to link it manually.</li>
+        <li><strong>Restore a purchase?</strong> Open <em>Settings &rarr; Home Bridge Tidy Unlimited &rarr; Restore Purchases</em>.</li>
+      </ul>
+
+      <h2>Report a Bug or Request a Feature</h2>
+      <p>Please open an issue on GitHub: <a href="https://github.com/no5tyle/home-bridge-tidy-docs/issues">github.com/no5tyle/home-bridge-tidy-docs/issues</a>.</p>
+    </article>
+  </main>
+</body>
+</html>

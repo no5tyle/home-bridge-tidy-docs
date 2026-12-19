@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Home Bridge Tidy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --accent: #007aff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b0e;
+        --card: #16161a;
+        --fg: #f5f5f7;
+        --muted: #98989f;
+        --border: #2c2c2e;
+        --accent: #0a84ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    h1 { font-size: 28px; letter-spacing: -0.025em; margin: 0 0 6px; }
+    h2 { font-size: 17px; margin: 24px 0 6px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+    .back { display: inline-block; margin-bottom: 16px; font-size: 14px; font-weight: 500; color: var(--accent); text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="./index.html">&larr; Home Bridge Tidy</a>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective date: December 20, 2026</p>
+
+      <p><strong>Home Bridge Tidy</strong> is designed to work completely on your device without a developer-operated cloud backend. We do not collect, transmit, sell, or share your personal data.</p>
+
+      <h2>1. Data We Collect</h2>
+      <p><strong>None.</strong> Home Bridge Tidy has no accounts, no analytics, no crash-reporting SDKs, no advertising, and no third-party tracking of any kind.</p>
+
+      <h2>2. Home Assistant Connection</h2>
+      <ul>
+        <li>Your device connects directly to the Home Assistant server URL you enter or discover on your local network via Bonjour (<code>_home-assistant._tcp</code>).</li>
+        <li>Your Home Assistant OAuth credentials or optional Long-Lived Access Token are stored exclusively in your device's <strong>iOS Keychain</strong> and are never sent anywhere other than your own Home Assistant server.</li>
+      </ul>
+
+      <h2>3. Apple Home (HomeKit) Data</h2>
+      <p>Home Bridge Tidy accesses your Apple Home rooms and accessories solely on-device via Apple's HomeKit framework to preview changes, create missing rooms, and move or rename accessories when you explicitly confirm a sync. This data never leaves your device.</p>
+
+      <h2>4. Local &amp; iCloud Storage</h2>
+      <ul>
+        <li>Your app preferences, custom room mappings, manual accessory mappings, and last-sync undo snapshot are stored locally on your device.</li>
+        <li>Your remaining free sync count is stored in your device Keychain and synced across your devices via your private <strong>iCloud Key-Value Storage</strong> container. The developer cannot view or access your iCloud data.</li>
+      </ul>
+
+      <h2>5. In-App Purchases</h2>
+      <p>Optional one-time purchases are processed entirely by Apple via StoreKit. We never receive your payment information.</p>
+
+      <h2>6. Your Choices &amp; Deletion</h2>
+      <p>You can remove your saved Home Assistant credentials at any time inside the app's <strong>Settings</strong> tab. Deleting the app removes its local data and preferences from your device.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have questions about this policy, please open an issue on the project's GitHub repository or visit the <a href="./support.html">Support</a> page.</p>
+    </article>
+  </main>
+</body>
+</html>

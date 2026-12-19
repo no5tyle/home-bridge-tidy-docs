@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home Bridge Tidy</title>
+  <meta name="description" content="Keep Apple Home rooms organized from Home Assistant — 100% local, private, and no subscription." />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --fg: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #e5e5ea;
+      --accent: #007aff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0b0e;
+        --card: #16161a;
+        --fg: #f5f5f7;
+        --muted: #98989f;
+        --border: #2c2c2e;
+        --accent: #0a84ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: 32px; letter-spacing: -0.025em; margin: 0 0 10px; }
+    h2 { font-size: 18px; letter-spacing: -0.01em; margin: 0 0 8px; }
+    p { margin: 0 0 12px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav { display: flex; gap: 18px; margin-top: 20px; font-size: 14px; font-weight: 500; }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: color-mix(in srgb, var(--accent) 12%, transparent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    footer { font-size: 13px; color: var(--muted); text-align: center; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <span class="badge">iOS &amp; iPadOS</span>
+      <h1>Home Bridge Tidy</h1>
+      <p>Keep your Apple Home rooms (and optional names) effortlessly organized using your Home Assistant areas. 100% local, zero cloud backend, no subscription.</p>
+      <div class="nav">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Highlights</h2>
+      <ul>
+        <li>Direct Home Assistant connection with OAuth sign-in and LAN discovery</li>
+        <li>Creates missing Apple Home rooms automatically</li>
+        <li>Room-only default so existing Siri names stay untouched unless you opt in</li>
+        <li>Manual mapping for any accessories that don't auto-match</li>
+        <li>Undo snapshot for your last sync</li>
+        <li>3 free syncs, then a single one-time purchase for unlimited syncs</li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Home Bridge Tidy &middot; <a href="./privacy.html">Privacy Policy</a> &middot; <a href="./support.html">Support</a>
+    </footer>
+  </main>
+</body>
+</html>
