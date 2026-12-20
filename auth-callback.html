@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Returning to Home Bridge Tidy…</title>
+  <script>
+    (function () {
+      var target = "homebridgetidy://auth/callback" + window.location.search + window.location.hash;
+      window.location.replace(target);
+    })();
+  </script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+      padding: 24px;
+      text-align: center;
+      color: #1d1d1f;
+      background: #f5f5f7;
+    }
+    a { color: #007aff; text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Returning to Home Bridge Tidy…</h1>
+    <p><a id="open-link" href="homebridgetidy://auth/callback">Tap here</a> if the app didn't open automatically.</p>
+  </main>
+  <script>
+    document.getElementById("open-link").href = "homebridgetidy://auth/callback" + window.location.search + window.location.hash;
+  </script>
+</body>
+</html>
